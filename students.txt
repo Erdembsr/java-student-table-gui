@@ -1,0 +1,11 @@
+ID, NAME SURNAME, AGE, GPA
+101,John Doe,20,3.7
+102,Jane Smith,19,3.9
+103,Bob Brown,21,3.5
+104,Alice Johnson,22,3.8
+105,Charlie Wilson,20,3.2
+106,Ella White,23,3.6
+107,Michael Brown,19,3.4
+108,Emily Davis,21,3.1
+109,Daniel Garcia,22,3.3
+110,Sophia Martinez,20,3.9
